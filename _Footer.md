@@ -1,0 +1,1 @@
+# This is a footer for all the wikis
